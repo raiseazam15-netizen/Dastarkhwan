@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cook Profile | DastarKhwan</title>
+    <meta name="description"
+        content="View cook profile, weekly menu, pricing plans and subscribe to your favourite home cook on DastarKhwan." />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <nav id="navbar" class="scrolled">
+        <div class="container">
+            <div class="navbar-inner">
+                <a href="index.html" class="nav-logo">
+                    <div class="logo-icon">🍛</div>DastarKhwan
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="browse-cooks.html">Browse Cooks</a></li>
+                    <li><a href="meal-plans.html">Meal Plans</a></li>
+                    <li><a href="become-a-cook.html">Become a Cook</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a href="browse-cooks.html" class="btn btn-primary nav-cta">Order Now</a>
+                <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+    <div class="mobile-menu">
+        <a href="index.html">🏠 Home</a>
+        <a href="browse-cooks.html">👩‍🍳 Browse Cooks</a>
+        <a href="meal-plans.html">🍱 Meal Plans</a>
+        <a href="become-a-cook.html">✨ Become a Cook</a>
+        <a href="about.html">ℹ️ About Us</a>
+        <a href="contact.html">📞 Contact</a>
+    </div>
+
+    <!-- PROFILE HERO BANNER -->
+    <div class="profile-hero">
+        <div class="container">
+            <div style="margin-top: 20px;">
+                <a href="browse-cooks.html" style="color:rgba(255,255,255,0.7); font-size:0.9rem;"><i
+                        class="fas fa-arrow-left"></i> Back to Cooks</a>
+            </div>
+        </div>
+    </div>
+
+    <section class="section bg-cream" style="padding-top:0;">
+        <div class="container">
+
+            <!-- Profile Card -->
+            <div class="profile-card" id="profile-card-main">
+                <!-- Injected by cook-profile.js -->
+            </div>
+
+            <div style="display:grid; grid-template-columns:1.4fr 1fr; gap:40px; margin-top:40px;"
+                class="profile-grid-resp">
+
+                <!-- Weekly Menu -->
+                <div>
+                    <div
+                        style="background:var(--card-bg); border:1px solid var(--border); border-radius:var(--radius-lg); padding:32px;">
+                        <h3 style="margin-bottom:20px; font-size:1.3rem;">📅 This Week's Menu</h3>
+                        <div class="menu-week-tabs" id="week-tabs">
+                            <button class="active" data-day="0">Mon</button>
+                            <button data-day="1">Tue</button>
+                            <button data-day="2">Wed</button>
+                            <button data-day="3">Thu</button>
+                            <button data-day="4">Fri</button>
+                            <button data-day="5">Sat</button>
+                            <button data-day="6">Sun</button>
+                        </div>
+                        <div id="menu-items-container">
+                            <!-- Injected by JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pricing + Subscription -->
+                <div>
+                    <div
+                        style="background:var(--card-bg); border:1px solid var(--border); border-radius:var(--radius-lg); padding:32px;">
+                        <h3 style="margin-bottom:20px; font-size:1.3rem;">💰 Subscription Plans</h3>
+                        <div class="plan-toggle" id="profile-toggle">
+                            <button class="active" data-plan="daily">Daily</button>
+                            <button data-plan="weekly">Weekly</button>
+                            <button data-plan="monthly">Monthly</button>
+                        </div>
+                        <div id="pricing-plans" style="margin-top:24px;">
+                            <!-- Injected by JS -->
+                        </div>
+                        <a href="#subscribe-cta" class="btn btn-primary"
+                            style="width:100%; justify-content:center; margin-top:20px; font-size:1rem;"
+                            id="subscribe-btn">
+                            <i class="fas fa-heart"></i> Subscribe to This Cook
+                        </a>
+                        <p style="text-align:center; font-size:0.78rem; color:var(--text-muted); margin-top:12px;">
+                            Cancel anytime • Secure payment via JazzCash / EasyPaisa</p>
+                    </div>
+
+                    <!-- Cook Badges -->
+                    <div
+                        style="background:var(--card-bg); border:1px solid var(--border); border-radius:var(--radius-lg); padding:28px; margin-top:20px;">
+                        <h4
+                            style="margin-bottom:16px; font-family:'Poppins',sans-serif; font-size:0.95rem; font-weight:600;">
+                            Cook Credentials</h4>
+                        <div style="display:flex; flex-direction:column; gap:10px;">
+                            <div style="display:flex; align-items:center; gap:10px; font-size:0.88rem;">✅
+                                <strong>Verified Kitchen</strong> — Hygiene inspection passed</div>
+                            <div style="display:flex; align-items:center; gap:10px; font-size:0.88rem;">🏠 <strong>Home
+                                    Kitchen</strong> — Cooked fresh daily</div>
+                            <div style="display:flex; align-items:center; gap:10px; font-size:0.88rem;">⭐ <strong>Top
+                                    Rated</strong> — 4.8+ average rating</div>
+                            <div style="display:flex; align-items:center; gap:10px; font-size:0.88rem;">🔒 <strong>CNIC
+                                    Verified</strong> — Identity confirmed</div>
+                            <div style="display:flex; align-items:center; gap:10px; font-size:0.88rem;">📦
+                                <strong>On-Time Delivery</strong> — 98% punctuality rate</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reviews -->
+            <div
+                style="margin-top:40px; background:var(--card-bg); border:1px solid var(--border); border-radius:var(--radius-lg); padding:32px;">
+                <div
+                    style="display:flex; justify-content:space-between; align-items:center; margin-bottom:28px; flex-wrap:wrap; gap:12px;">
+                    <h3 style="font-size:1.3rem;">⭐ Customer Reviews</h3>
+                    <div id="overall-rating" style="display:flex; align-items:center; gap:12px;"></div>
+                </div>
+                <div id="reviews-container" style="display:grid; grid-template-columns:1fr 1fr; gap:20px;">
+                    <!-- Injected by JS -->
+                </div>
+            </div>
+
+            <!-- Subscribe CTA -->
+            <div id="subscribe-cta"
+                style="margin-top:40px; background:linear-gradient(135deg,var(--primary),var(--primary-dark)); border-radius:var(--radius-xl); padding:48px; text-align:center; color:#fff;">
+                <h2 style="margin-bottom:12px;">Ready to Subscribe?</h2>
+                <p style="color:rgba(255,255,255,0.8); margin-bottom:32px; font-size:1.05rem;">Get fresh, homemade meals
+                    delivered every day. Cancel or pause anytime.</p>
+                <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
+                    <a href="contact.html" class="btn btn-cta btn-lg"><i class="fas fa-phone"></i> Call to Subscribe</a>
+                    <a href="https://wa.me/923001234567" class="btn btn-outline-white btn-lg" target="_blank"><i
+                            class="fab fa-whatsapp"></i> WhatsApp Us</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo">
+                        <div class="logo-icon">🍛</div>DastarKhwan
+                    </div>
+                    <p>Pakistan's warmest homemade food marketplace.</p>
+                    <div class="footer-socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="browse-cooks.html">Browse Cooks</a>
+                    <a href="meal-plans.html">Meal Plans</a>
+                    <a href="become-a-cook.html">Become a Cook</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4><a href="#">FAQs</a><a href="#">Refund Policy</a><a href="#">Privacy Policy</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <form id="footer-newsletter-form">
+                        <div class="footer-newsletter">
+                            <input type="email" placeholder="Your email" required />
+                            <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 DastarKhwan. Made with ❤️ in Pakistan</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/923001234567" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+    <style>
+        @media (max-width: 768px) {
+            .profile-grid-resp {
+                grid-template-columns: 1fr !important;
+            }
+
+            #reviews-container {
+                grid-template-columns: 1fr !important;
+            }
+        }
+    </style>
+
+    <script src="js/main.js"></script>
+    <script src="js/cook-profile.js"></script>
+</body>
+
+</html>
